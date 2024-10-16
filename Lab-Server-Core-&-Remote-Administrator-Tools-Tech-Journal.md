@@ -8,3 +8,4 @@ Creating a Group Policy to Map the S:\ drive to the \\FS01\Sales share for all u
 *Don't hit ok yet*
 7.) Click on the common tab and check the box for Item-level targeting 
 8.) Click targeting > New Item > Security Group > Enter the name Sales-Users and hit > ok > ok
+9.) in ad and fs enter gpupdate /force into a command line
