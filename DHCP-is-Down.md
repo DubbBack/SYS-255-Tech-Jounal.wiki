@@ -10,3 +10,6 @@ Leasing new ip on WKS01:
 In cmd line on wks01 enter 
 1. ipconfig /release 
 2. ipconfig /renew
+
+Checking new lease assignment on fs01:
+* Type Get-DhcpServerv4Lease -ScopeID 10.0.5.0
