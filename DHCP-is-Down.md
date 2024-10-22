@@ -1,8 +1,6 @@
 Setting up DHCP on AD:
-
-Step1 - In server manager add roles and features
-
-Step2 - Roles and Features wizard FS01-(fname) > Role = DHCP Server > Features = DHCP Server Tools (Path: Remote Server Addministration Tools/Role Administration tools) > Install
+1. In server manager add roles and features
+2. Roles and Features wizard FS01-(fname) > Role = DHCP Server > Features = DHCP Server Tools (Path: Remote Server Addministration Tools/Role Administration tools) > Install
 
 Setting the scope on the DHCP Server:
 - on fs01 enter powershell and andd a new scope via the command: 
