@@ -12,7 +12,7 @@ Joining a Windows domain on linux:
 * forwardable = true
 
 [realms]
-- COLIN.LOCAL = {
+_ COLIN.LOCAL = {
 * kdc = ad02-colin.colin.local
 * admin_server = ad02-colin.colin.local
 * default_domain = colin.local
