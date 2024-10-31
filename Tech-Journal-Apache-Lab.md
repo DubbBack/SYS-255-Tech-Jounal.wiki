@@ -1,6 +1,7 @@
 Joining a Windows domain on linux:
 1. To install the realm type: install realmd samba samba-common oddjob oddjob-mkhomedir sssd
 2. Confirm /etc/krb5.conf is set correctly - 
+
 [libdefaults]
 * default_realm = COLIN.LOCAL
 * dns_lookup_realm = true
