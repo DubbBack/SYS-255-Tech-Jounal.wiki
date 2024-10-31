@@ -3,7 +3,7 @@ Joining a Windows domain on linux:
 2. Confirm /etc/krb5.conf is set correctly - 
 
 [libdefaults]
-    * default_realm = COLIN.LOCAL
+* default_realm = COLIN.LOCAL
     * dns_lookup_realm = true
     * dns_lookup_kdc = true
     * rdns = false
