@@ -22,3 +22,15 @@ COLIN.LOCAL = {
 [domain_realm]
 * .colin.local = COLIN.LOCAL
 * colin.local = COLIN.LOCAL
+3. Finally to join the realm enter: realm join --user=colin.woodrow-adm@COLIN.LOCAL colin.local
+
+Installing Apache and configuring firewall ports:
+1. Install httpd with: sudo dnf install httpd -y 
+2. Start and enable service with:
+* sudo systemctl start httpd
+* sudo systemctl enable httpd
+3. Configure firewall:
+* sudo firewall-cmd --permanent --add-service=http
+* sudo firewall-cmd --permanent --add-service=https
+* sudo firewall-cmd --reload
+4. Check httpd status: sudo systemctl status httpd
